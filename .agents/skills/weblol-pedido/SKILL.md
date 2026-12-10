@@ -38,13 +38,15 @@ Responda na ordem e pare no primeiro "sim":
 
 `pedido:` para no portão em qualquer tamanho. `planeje` entrega só o plano.
 
-Pedidos de admin e login: leia [historico-admin-login.md](../../../docs/historico-admin-login.md). Se a mudança for importante, pergunte ao Bruno antes e registre a escolha dele no mesmo arquivo.
+Pedidos de admin e login: leia [historico-admin-login.md](../../../docs/historico-admin-login.md). Registre a mudança no mesmo arquivo. Não precisa da aprovação do Bruno, a não ser que a tarefa mexa na conta dele (senha, conta admin) ou publique regras do Firestore: nesses casos, pare e avise o Fabiano (regra em [AGENTS.md](../../../AGENTS.md#admin-e-login)).
 
 ## 5. Perguntar só o que muda a entrega
 
 Avance com uma suposição fácil de reverter quando ela permitir. Pergunte quando interpretações plausíveis mudarem o que será entregue. Ofereça opções descritas pelo uso no WebLol, com a recomendada primeiro, e diga onde cada coisa fica na tela e como a pessoa interage com ela.
 
 ## Formato na conversa
+
+Em pedido P, basta uma linha com o tamanho, o resultado esperado e o próximo passo. O bloco completo é para M e G.
 
 ```md
 **Tamanho:** M (toca Composições e Ordem do draft)

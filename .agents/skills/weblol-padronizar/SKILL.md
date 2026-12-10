@@ -32,7 +32,7 @@ Regras do time ficam no repositório. A memória pessoal do Claude não chega ao
 
 - Procure a regra nos arquivos acima. Se já existir, a correção é uma segunda violação: vá ao passo 5.
 - Se contradisser uma ADR aceita, proponha uma ADR nova que a substitua. Não edite a antiga.
-- Se tocar admin ou login, pergunte ao Bruno e registre em [historico-admin-login.md](../../../docs/historico-admin-login.md).
+- Se tocar admin ou login, siga a regra de aprovação do [AGENTS.md](../../../AGENTS.md#admin-e-login) e registre em [historico-admin-login.md](../../../docs/historico-admin-login.md).
 - Nome salvo (chave local, campo, coleção, rota) é contrato. Registre o nome canônico no glossário e converta na fronteira. Renomear o dado salvo exige migração e ADR.
 
 ## 4. Aplicar
